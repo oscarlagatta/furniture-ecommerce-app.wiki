@@ -57,8 +57,8 @@ expo build:ios
 ```
 
 ## Configuration
-[Provide information on how to configure the application, such as API keys, environment variables, etc.]
-- Create a `.env` file in the root directory and add the necessary environment variables. For example:
+[to be provided.]
+- Instructions will come here, these below are examples:
     ```plaintext
     API_URL=https://api.your-ecommerce-app.com
     GOOGLE_MAPS_API_KEY=your_google_maps_api_key
